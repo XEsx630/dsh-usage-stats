@@ -66,3 +66,7 @@ dsh plugin --profile desktop add github:XEsx630/dsh-usage-stats
 ```
 
 `?refresh=1` 跳过 5 分钟缓存。
+
+## License
+
+[MITNC-1.0](LICENSE)
